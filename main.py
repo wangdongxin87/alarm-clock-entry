@@ -1,6 +1,6 @@
 import os
 
-LINE = "Five stars: it doesn't wake me — it evicts me from sleep like rent is due. No grace period. It collects daily."
+LINE = "Five stars: it doesn't wake me, it evicts me from sleep like rent's due. No grace period, no snooze mercy. It collects daily at dawn."
 
 MAX_CHARS = 140
 
